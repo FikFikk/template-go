@@ -1,0 +1,19 @@
+# Binary hasil build
+/bin/
+/tmp/
+*.exe
+*.out
+
+# Environment lokal (jangan commit secret asli)
+.env
+
+# Cache & coverage Go
+*.test
+coverage.out
+coverage.html
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

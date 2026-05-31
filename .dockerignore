@@ -1,0 +1,16 @@
+# Abaikan file yang tidak perlu masuk ke build context Docker.
+.git
+.github
+.vscode
+.idea
+bin/
+*.exe
+*.test
+*.out
+coverage*
+.env
+.air.toml
+tmp/
+docs/
+README.md
+*.md

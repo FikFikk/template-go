@@ -1,0 +1,27 @@
+# Konfigurasi golangci-lint. Set linter yang umum & tidak terlalu bising
+# untuk sebuah starter template. Sesuaikan sesuai kebutuhan project.
+run:
+  timeout: 5m
+  tests: true
+
+linters:
+  enable:
+    - errcheck # pastikan error tidak diabaikan diam-diam
+    - govet # analisis statis bawaan
+    - ineffassign # deteksi assignment yang tidak terpakai
+    - staticcheck # set aturan staticcheck yang luas
+    - unused # deteksi kode yang tidak terpakai
+    - misspell # typo pada komentar/string
+    - revive # pengganti golint yang configurable
+    - gofmt # format kode
+    - goimports # rapikan import
+
+issues:
+  # Tampilkan semua isu (jangan batasi per-linter).
+  max-issues-per-linter: 0
+  max-same-issues: 0
+  exclude-rules:
+    # File test boleh lebih longgar.
+    - path: _test\.go
+      linters:
+        - errcheck
